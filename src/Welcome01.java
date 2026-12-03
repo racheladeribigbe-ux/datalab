@@ -9,7 +9,7 @@ import noaa.Feed;
  */
 public class Welcome01 {
    public static void main(String[] args) {
-      String id = "KSEA";
+      String id = "KCLE";
       Feed obs = Feed.load("https://forecast.weather.gov/xml/current_obs/" + id + ".xml");
 
       String place = obs.getString("location");
