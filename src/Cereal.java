@@ -47,7 +47,7 @@ public int getcups(){return cups;}
 
 
     public String toString(){
-        return this.name+ " - Calories" + calories + " fiber" + fiber + "g, Carbs + g, Serving ";
+        return this.name+ " - Calories" + calories + " fiber" + fiber + "g, Carbs + g, Serving "+ cups + "cups";
 
 }
 

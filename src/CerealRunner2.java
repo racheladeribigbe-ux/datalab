@@ -14,7 +14,7 @@ import java.io.FileNotFoundException;
 public class CerealRunner2 {
     // Declare your instance variable here
     // You need an ArrayList to store Cereal objects
-
+    private ArrayList<Cereal> cereals;
 
 
     /**
@@ -34,8 +34,30 @@ public class CerealRunner2 {
      * 7. Handle FileNotFoundException with try-catch
      */
     public CerealRunner2() {
+        //init our container
+        cereals = new ArrayList<>();
+        //error handling
+        File f = new File("cerealSubset.csv");
+        try{
+            s = new Scanner(f);
+            
+            while(!s.hasNextLine()){
+                String line = s.nextLine;
+                if(line.isBlank()) continue;
+                ///loop as long as there is another line to read
+         String[] row =line.split(",");
+         // split by comma breaks
+         // insert each row into our cereal's collection as a smart object
+         cereals.add(new Cereal(row[0], Integer.parseInt (row[1]),Integer.parseInt (row[2]),
+         Integer.parseInt (row[3]), Double.parseDouble (row[4])));
+        }
+        // clean up
+        s.close();
 
-
+        } catch(FileNotFoundException e){
+            System.out.println("No file found");
+        }
+        
 
 
     }
@@ -44,7 +66,7 @@ public class CerealRunner2 {
      * Getter method for the cereals ArrayList
      */
     public ArrayList<Cereal> getCereals() {
-        return null;  // Fix this
+        return cereals;  
     }
 
     /**
@@ -52,11 +74,11 @@ public class CerealRunner2 {
      */
     public static void main(String[] args) {
         // Create a CerealRunner2 object
-
+        CerealRunner2 app = new Cereal Runner2;
 
         // Print the number of records created
         // Should output: "76 records created."
-
+        System.out.println(app.getCereals().size + " records created.");
 
     }
 }
