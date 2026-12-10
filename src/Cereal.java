@@ -23,7 +23,7 @@ public class Cereal {
     // Write your constructor here
     // It should take 5 parameters in this order:
     // String name, int calories, int fiber, int carbohydrates, double cups
-    public cereal(String name, int calories, int fiber, int carbohydrates, double cups){
+    public Cereal(String name, int calories, int fiber, int carbohydrates, double cups){
         this.name = name;
         this.calories = calories;
         this.fiber = fiber;
@@ -35,8 +35,8 @@ public class Cereal {
 public String getname() {return name;}
 public int getCalories() {return calories;}
 public int getFiber(){return fiber;}
-public int getCarbohydrates(){return Carbohydrates;}
-public int getcups(){return cups;}
+public int getCarbohydrates(){ return carbohydrates; }
+public double getcups(){ return cups; }
 
 
 
