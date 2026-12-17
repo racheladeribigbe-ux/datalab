@@ -18,40 +18,42 @@ public class Cereal {
     private int carbohydrates;
     private double cups;
 
-
-
     // Write your constructor here
     // It should take 5 parameters in this order:
     // String name, int calories, int fiber, int carbohydrates, double cups
-    public Cereal(String name, int calories, int fiber, int carbohydrates, double cups){
+    public Cereal(String name, int calories, int fiber, int carbohydrates, double cups) {
         this.name = name;
         this.calories = calories;
         this.fiber = fiber;
         this.carbohydrates = carbohydrates;
         this.cups = cups;
-;
+
     }
 
-public String getname() {return name;}
-public int getCalories() {return calories;}
-public int getFiber(){return fiber;}
-public int getCarbohydrates(){ return carbohydrates; }
-public double getcups(){ return cups; }
+    public String getName() {
+        return name;
+    }
 
+    public int getCalories() {
+        return calories;
+    }
 
+    public int getFiber() {
+        return fiber;
+    }
 
+    public int getCarbohydrates() {
+        return carbohydrates;
+    }
 
+    public double getCups() {
+        return cups;
+    }
 
+    public String toString() {
+        return this.name + " - Calories" + calories + " fiber" + fiber + "g, Carbs + g, Serving " + cups + "cups";
 
-
-
-
-    public String toString(){
-        return this.name+ " - Calories" + calories + " fiber" + fiber + "g, Carbs + g, Serving "+ cups + "cups";
-
-}
-
-
+    }
 
     // Write your 5 getter methods here
     // getName() - returns String
@@ -60,16 +62,9 @@ public double getcups(){ return cups; }
     // getCarbohydrates() - returns int
     // getCups() - returns double
 
-
-
-
-
-
     // Write your toString() method here
     // Should return a String with all the cereal data
-    // Example: "100% Bran - Calories: 70, Fiber: 10g, Carbs: 5g, Serving: 0.33 cups"
-
-
-
+    // Example: "100% Bran - Calories: 70, Fiber: 10g, Carbs: 5g, Serving: 0.33
+    // cups"
 
 }
